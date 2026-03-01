@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mobile_device_module_7_welshjm.ProfilePage"
+             Title="ProfilePage">
+    <ScrollView>
+        <Grid ColumnDefinitions="Auto, *"
+           RowDefinitions="Auto, Auto, Auto" 
+           Padding="10">
+
+            <Label Grid.Row="0"
+                   Grid.Column="0"
+                   x:Name="UsernameLabel"
+                   FontSize="Title"
+                   HorizontalOptions="Center"/>
+
+            <Label Grid.Row="1"
+                   Grid.Column="0"
+                   x:Name="EmailLabel"
+                   FontSize="Title"
+                   HorizontalOptions="Center"/>
+
+            <Button HorizontalOptions="Center"
+             Text="Sign Out"
+             Clicked="Button_Clicked"
+             Grid.Row="2"
+             Grid.RowSpan="2"
+             Padding="20"/>
+
+        </Grid>
+    </ScrollView>
+</ContentPage>
